@@ -1,8 +1,11 @@
 # One Packet, One Genius Upgrade: The Golden Yolk Emulsion
 
+[![make.fun · u-bryanphan-one-packet-one-genius-upgrade-2ed9c040](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/pasukangaming/one-packet-upgrade-20261220/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/pasukangaming/one-packet-upgrade-20261220/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Python 3](https://img.shields.io/badge/python-3-blue.svg)
-![make.fun entry](https://img.shields.io/badge/make.fun-entry-orange.svg)
 
 A make.fun entry for **One Packet, One Genius Upgrade**
 (`u-bryanphan-one-packet-one-genius-upgrade-2ed9c040`).
@@ -41,3 +44,12 @@ cat /output/entry.txt
 The program validates that the entry is a single English sentence of at
 most 180 characters before writing it as UTF-8 to `/output/entry.txt`.
 The sentence is 169 characters, inside the gate with room to spare.
+
+## Bounty
+
+This repository is the entry for the make.fun bounty
+`u-bryanphan-one-packet-one-genius-upgrade-2ed9c040`. The three badges
+at the top of this README are the official make.fun badges for this
+bounty: the main bounty badge, the live rank badge for
+`pasukangaming/one-packet-upgrade-20261220`, and the reward badge.
+They link to the bounty page and its leaderboard on make.fun.
